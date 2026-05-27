@@ -1,0 +1,26 @@
+{
+  "name": "Engine Area — Ghid interactiv",
+  "short_name": "Engine Area",
+  "description": "Ghid interactiv cu 8 componente sub capotă, DTC-uri și costuri",
+  "start_url": "./engine_area_interactive.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07090f",
+  "theme_color": "#ff7a1a",
+  "icons": [
+    {
+      "src": "./icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "apple touch icon"
+    },
+    {
+      "src": "./icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["auto", "reference", "utilities"],
+  "lang": "ro"
+}
